@@ -1,6 +1,9 @@
 name: Auto CI
 on: [push, pull_request]
 
+permissions:
+  contents: read
+
 jobs:
   build:
     name: Build frontend

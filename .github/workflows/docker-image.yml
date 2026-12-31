@@ -5,6 +5,10 @@ on:
     tags:
       - '*'
 
+permissions:
+  contents: read
+  packages: write # push to ghcr.io
+
 jobs:
   build:
     runs-on: ubuntu-latest
